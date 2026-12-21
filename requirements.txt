@@ -1,0 +1,7 @@
+# Install a CUDA-compatible PyTorch build first when training on a GPU.
+torch==2.5.1
+numpy
+pandas
+scipy
+scikit-learn
+torch-geometric==2.7.0

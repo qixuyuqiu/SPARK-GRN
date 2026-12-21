@@ -1,0 +1,3 @@
+"view","n_candidates","foreground","foreground_supported","pairs","matched_supported_fg","matched_supported_bg","discordant_fg_only","discordant_bg_only","matched_p","matched_q","max_abs_smd"
+"all",1067,168,158,87,83,76,7,0,0.015625,0.0625,0.0104692764614641
+"prior_unseen",906,79,75,40,38,33,5,0,0.0625,0.2109375,0.0299508150335152

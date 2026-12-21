@@ -1,0 +1,7 @@
+Target,Evidence,Supported,Support_Label
+FKBP5,ChIP,True,Yes
+FKBP5,DEX,True,Yes
+FKBP5,Perturbation,True,Yes
+SLC7A5,ChIP,True,Yes
+SLC7A5,DEX,False,No
+SLC7A5,Perturbation,True,Yes
